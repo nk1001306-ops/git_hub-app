@@ -1,0 +1,49 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body{
+    font-family: Arial,sans-serif;
+    background:#d2cadd;
+    color:white;
+}
+/* 1. Navigation bar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background:#352A50 ;
+}
+.navbar h2{
+    color:#2563eb;
+}
+.nav-links{
+    display: flex;
+    gap: 35px;
+}
+.nav-links a,
+.footer-links a{
+    text-decoration:none;
+    color:white;
+}
+button{
+    background: cornflowerblue;
+    color: white;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hero{
+    align-items: center;
+    padding: 50px;
+    justify-content: space-between;
+}
+.hero-contant{
+    align-items: center;
+    padding: 20px 6%;
+    background:#352A50 ;
+}
